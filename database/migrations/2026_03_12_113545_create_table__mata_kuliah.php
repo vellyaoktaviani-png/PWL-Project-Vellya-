@@ -13,6 +13,11 @@ return new class extends Migration
     {
         Schema::create('table__mata_kuliah', function (Blueprint $table) {
             $table->id();
+            $table->string('Jurusan_id');
+            $table->string('Kode Mk');
+            $table->string('Nama Mk');
+            $table->string('sks');
+            $table->string('Dosen_id');
             $table->timestamps();
         });
     }
