@@ -19,6 +19,7 @@ return new class extends Migration
             $table->string('sks');
             $table->string('Dosen_id');
             $table->timestamps();
+            
         });
     }
 
